@@ -1,0 +1,7 @@
+{
+  "name": "Aman - Fraud Prevention Platform",
+  "description": "A comprehensive Arabic platform to combat fraud in food, medicine, and fertilizers using AI verification and reporting tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
